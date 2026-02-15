@@ -1,0 +1,6 @@
+@hiddenking_HostAddress = http://localhost:5082
+
+GET {{hiddenking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
